@@ -13,7 +13,7 @@
 
     <div class="row justify-content-center">
         <div class="col-lg-7">
-            <div class="card bg-warning bg-gradient">
+            <div class="card bg-info bg-gradient">
                 <div class="fw-semibold px-3 pt-3">Thêm danh mục</div>
                 <div class="card-body">
                     <?php

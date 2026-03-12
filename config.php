@@ -6,5 +6,5 @@
     define("PASSWORD", "123456");
 
     // 2. Cấu hình phân trang (Bổ sung theo Bước 2 trong ảnh)
-    define("SO_SP_TREN_TRANG", 6); // Bạn có thể đổi 10 thành số khác tùy ý
+    define("SO_SP_TREN_TRANG", 4); // Bạn có thể đổi 10 thành số khác tùy ý
 ?>

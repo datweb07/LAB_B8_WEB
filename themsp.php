@@ -19,7 +19,7 @@ taoKetNoi($link);
 
     <div class="row justify-content-center">
         <div class="col-lg-8">
-            <div class="card bg-warning bg-gradient">
+            <div class="card bg-info bg-gradient">
                 <div class="fw-semibold px-3 pt-3">Thêm sản phẩm</div>
                 <div class="card-body">
                     <?php

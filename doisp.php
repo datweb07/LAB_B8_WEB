@@ -20,7 +20,7 @@ $editingId = isset($_GET['sp']) ? (int) $_GET['sp'] : 0;
 
     <div class="row justify-content-center">
         <div class="col-lg-9">
-            <div class="card bg-warning bg-gradient">
+            <div class="card bg-info bg-gradient">
                 <div class="fw-semibold px-3 pt-3">Sửa sản phẩm</div>
                 <div class="card-body">
                     <?php if ($editingId <= 0) { ?>

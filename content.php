@@ -26,11 +26,11 @@ while ($rows = mysqli_fetch_assoc($result)) {
     $hasProduct = true;
     echo "
     <div class='col-sm-6 col-lg-4'>
-        <div class='card h-100 bg-warning bg-gradient'>
+        <div class='card h-100 bg-info bg-gradient'>
             <div class='card-body d-flex flex-column'>
                 <h5 class='card-title'>" . htmlspecialchars($rows['ten']) . "</h5>
                 <p class='card-text text-muted flex-grow-1'>" . nl2br(htmlspecialchars($rows['mota'])) . "</p>
-                <p class='text-danger fw-bold mb-3'>Giá: " . number_format((float) $rows['gia'], 0, ',', '.') . " VND</p>
+                <p class='text-danger fw-bold mb-3 text-white'>Giá: " . number_format((float) $rows['gia'], 0, ',', '.') . " VND</p>
                 <a href='chitiet.php?sp=" . (int) $rows['id'] . "' class='btn btn-primary mt-auto rounded-0'>Xem chi tiết</a>
             </div>
         </div>
